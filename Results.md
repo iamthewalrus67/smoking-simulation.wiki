@@ -3,9 +3,30 @@
 Як було згадано вище, кластери курців дійсно формуються ближче до країв області симуляції (однак так відбувається не завжди), а групи з людей, що не палять, частіше розташовані ближче до центру. Протягом усіх симуляцій низькою залишалася кількість людей, що не палять, але мають високу схильність до цього, що може свідчити про те, що почати курити дуже легко.
 
 1. Випадкове початкове розміщення. У кінці симуляції великий відсоток тих, хто пробував палити, але кинув (близько 400 людей). Спостережено досить малий відсоток тих, хто мають високу схильність почати палити, що може свідчити про формування стійкості до шкідливої звички. Біля половини людей пробували палити хоча б один раз (що, до речі, збігається з офіційною статистикою, за якою 63% людей пробували курити). Серед людей похилого віку за час симуляції різко зростає кількість тих, хто кинули палити, а серед дорослих (в тому числі й молодого віку) зменшується частка людей, що не палять і мають до цього низьку схильність. Найстабільніші тенденції спостерігаються серед підлітків: серед них найбільше осіб з категорії “non-smokers”, практично не змінюється число курців із малим стажем.
-![]()
+<p float="left">
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/grid70x70_start.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/grid70x70_middle.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/grid70x70_end.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/grid70x70_graphs.png"/>
+</p>
+
 2. Курці розташовані ближче до країв області. На відміну від першого випадку, графіки для всіх чотирьох вікових категорій стрибкоподібні, найменше серед усіх - осіб, що кинули палити та тих, що не палять, але мають високу схильність. Чисельність курців з різним стажем є високою протягом більшості часу і набуває найбільшого значення приблизно на середині симуляції, проте різко зменшується наприкінці. Цікавою в цьому випадку є статистика для людей похилого віку, адже відсоток курців набагато вищий за тих, хто не палять.
+
+<p float="left">
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/sidegrid70x70_start.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/sidegrid70x70_middle.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/sidegrid70x70_end.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/sidegrid70x70_graphs.png"/>
+</p>
+
 3. Переважна більшість курців згуртовані в центрі. Як показують графіки, частка людей, що не палять, в даному випадку найвища серед усіх варіантів симуляції. Стабільно низьким для всіх вікових категорій залишається відсоток курців (із будь-яким стажем). Оскільки з віком зростає ймовірність того, що людина пробувала палити, серед людей похилого віку зростає частка тих, що кинули. Загалом наприкінці симуляції “не курці” складають близько 95% усіх осіб, що також суттєво відрізняється від попередніх симуляцій.
+
+<p float="left">
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/centregrid70x70_start.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/centregrid70x70_middle.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/centregrid70x70_end.png"/>
+<img src="https://github.com/iamthewalrus67/smoking-simulation/blob/master/img/centregrid70x70_graphs.png"/>
+</p>
 
 ## Загальні висновки
 
